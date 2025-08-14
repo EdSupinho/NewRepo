@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "4oGRP+D4FdA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\K JUNIOR\\Downloads\\weatherapp-winforms-main\\WeatherApp\\WeatherApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\K JUNIOR\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
